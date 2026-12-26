@@ -27,6 +27,8 @@ Grab the latest `.AppImage` from the [Releases page](https://github.com/workloud
 
 The recommended way to install it is with [Gear Lever](https://flathub.org/apps/it.mijorus.gearlever), which integrates AppImages into your app menu and keeps them organized. Input does not create its own desktop file when the AppImage is run by hand, though it will install one for autostart once launched.
 
+Another supported method of installation is with [AppManager](https://github.com/kem-a/AppManager)
+
 ```bash
 flatpak install flathub it.mijorus.gearlever
 ```
